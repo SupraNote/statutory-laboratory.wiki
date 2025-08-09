@@ -22,6 +22,7 @@ Another option is simply have three different `data-*` attributes. Perhaps somet
 * `data-auth-type` = the type of authority being assigned.
 
 # For identifying special content types.
+
 Thinking specifically of sections in which one or more term is defined.
 
 Terms defined in statutes typically consist of at least three elements: (1) the term being defined; (2) a verb; and (3) the definition of the term.
